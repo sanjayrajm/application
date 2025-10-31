@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class BillingForm { private void InitializeComponent() {} } }

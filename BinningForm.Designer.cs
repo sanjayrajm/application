@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class BinningForm { private void InitializeComponent() {} } }

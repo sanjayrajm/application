@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class LoginForm { private void InitializeComponent() {} } }

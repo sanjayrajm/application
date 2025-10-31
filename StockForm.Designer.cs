@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class StockForm { private void InitializeComponent() {} } }

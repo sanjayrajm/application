@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class SettingsForm { private void InitializeComponent() {} } }

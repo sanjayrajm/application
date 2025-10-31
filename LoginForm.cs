@@ -1,0 +1,1 @@
+using System; using System.Windows.Forms; namespace EnterprisePOS { public partial class LoginForm : Form { public LoginForm() { InitializeComponent(); } public LoginForm(bool autoLogin) : this() {} } }

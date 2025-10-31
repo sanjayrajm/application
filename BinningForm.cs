@@ -1,0 +1,1 @@
+using System; using System.Windows.Forms; namespace EnterprisePOS { public partial class BinningForm : Form { public BinningForm() { InitializeComponent(); } public BinningForm(bool autoLogin) : this() {} } }

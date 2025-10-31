@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class QRGeneratorForm { private void InitializeComponent() {} } }

@@ -1,0 +1,1 @@
+namespace EnterprisePOS { partial class HomeForm { private void InitializeComponent() {} } }

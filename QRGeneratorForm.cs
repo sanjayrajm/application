@@ -1,0 +1,1 @@
+using System; using System.Windows.Forms; namespace EnterprisePOS { public partial class QRGeneratorForm : Form { public QRGeneratorForm() { InitializeComponent(); } public QRGeneratorForm(bool autoLogin) : this() {} } }
